@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Memories</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+  <div class="luxBg" aria-hidden="true"></div>
+  <div class="floatingHearts" aria-hidden="true"></div>
+
+  <header class="topNav">
+    <a class="topNav__brand" href="./index.html">❤️</a>
+    <div class="topNav__spacer"></div>
+    <a class="topNav__link" href="./letter.html">الرسالة</a>
+  </header>
+
+  <main class="page" role="main">
+    <section class="heroBlock">
+      <h1 class="pageTitle">الميموريز</h1>
+      <p class="pageLead">اختاري… وأنا هفتحها لك 💞</p>
+    </section>
+
+    <section class="folders" aria-label="Folders">
+      <a class="folderCard" href="./gallery.html?folder=البداية" data-tilt>
+        <div class="folderCard__thumb"></div>
+        <div class="folderCard__name">البداية</div>
+        <div class="folderCard__hint">افتح الذكريات</div>
+      </a>
+      <a class="folderCard" href="./gallery.html?folder=الرسايل" data-tilt>
+        <div class="folderCard__thumb folderCard__thumb--pink"></div>
+        <div class="folderCard__name">الرسايل</div>
+        <div class="folderCard__hint">كلامنا…</div>
+      </a>
+      <a class="folderCard" href="./gallery.html?folder=المكالمات" data-tilt>
+        <div class="folderCard__thumb folderCard__thumb--blue"></div>
+        <div class="folderCard__name">المكالمات</div>
+        <div class="folderCard__hint">صوتك…</div>
+      </a>
+      <a class="folderCard" href="./gallery.html?folder=صورنا" data-tilt>
+        <div class="folderCard__thumb folderCard__thumb--gold"></div>
+        <div class="folderCard__name">صورنا</div>
+        <div class="folderCard__hint">لحظاتنا</div>
+      </a>
+      <a class="folderCard" href="./gallery.html?folder=صورك" data-tilt>
+        <div class="folderCard__thumb folderCard__thumb--mint"></div>
+        <div class="folderCard__name">صورك</div>
+        <div class="folderCard__hint">إنت</div>
+      </a>
+      <a class="folderCard" href="./gallery.html?folder=صوري" data-tilt>
+        <div class="folderCard__thumb folderCard__thumb--violet"></div>
+        <div class="folderCard__name">صوري</div>
+        <div class="folderCard__hint">أنا</div>
+      </a>
+      <a class="folderCard" href="./gallery.html?folder=ذكرياتنا" data-tilt>
+        <div class="folderCard__thumb folderCard__thumb--rose"></div>
+        <div class="folderCard__name">ذكرياتنا</div>
+        <div class="folderCard__hint">الكل</div>
+      </a>
+    </section>
+
+    <div class="actionsRow">
+      <a class="btn btn--ghost" href="./timeline.html">← رجوع</a>
+    </div>
+  </main>
+
+  <footer class="footer">© <span id="year"></span> Happy Birthday</footer>
+
+  <script type="module" src="./js/main.js"></script>
+  <script>
+    window.__PAGE__ = 'folders';
+  </script>
+</body>
+</html>
+

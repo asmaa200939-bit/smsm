@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>رسالتنا</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+  <div class="luxBg" aria-hidden="true"></div>
+  <div class="floatingHearts" aria-hidden="true"></div>
+  <div class="stars" aria-hidden="true"></div>
+
+  <header class="topNav" aria-label="Main navigation">
+    <a class="topNav__brand" href="./index.html" aria-label="Home">❤️</a>
+    <nav class="topNav__links" aria-label="Menu">
+      <a class="topNav__link" href="./index.html">🏠 البداية</a>
+      <a class="topNav__link" href="./counter.html">🕰️ عدادنا</a>
+      <a class="topNav__link" href="./timeline.html">📖 بداية الحكاية</a>
+      <a class="topNav__link" href="./gallery.html">📸 ذكرياتنا</a>
+      <a class="topNav__link is-active" href="./letter.html">💌 رسالتنا</a>
+      <a class="topNav__link" href="./final.html">👑 النهاية</a>
+    </nav>
+  </header>
+
+  <main class="page" role="main">
+    <section class="heroBlock">
+      <h1 class="pageTitle">الرسالة…</h1>
+      <p class="pageLead">كلام بيتكتب بالحُب 🥹♥️</p>
+    </section>
+
+    <section class="letterCard glassCard">
+      <div class="typewriter" id="typewriter" aria-label="Letter content"></div>
+      <div class="typewriter__cursor" aria-hidden="true">|</div>
+    </section>
+
+    <div class="actionsRow">
+      <a class="btn btn--primary" href="./final.html">التالي →</a>
+    </div>
+  </main>
+
+  <footer class="footer">© <span id="year"></span> Mahmoud</footer>
+
+  <script type="module" src="./js/main.js"></script>
+  <script>
+    window.__PAGE__ = 'letter';
+  </script>
+</body>
+</html>
+

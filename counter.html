@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>عدادنا</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+  <div class="luxBg" aria-hidden="true"></div>
+  <div class="floatingHearts" aria-hidden="true"></div>
+  <div class="stars" aria-hidden="true"></div>
+
+  <header class="topNav" aria-label="Main navigation">
+    <a class="topNav__brand" href="./index.html" aria-label="Home">❤️</a>
+    <nav class="topNav__links" aria-label="Menu">
+      <a class="topNav__link" href="./index.html">🏠 البداية</a>
+      <a class="topNav__link is-active" href="./counter.html">🕰️ عدادنا</a>
+      <a class="topNav__link" href="./timeline.html">📖 بداية الحكاية</a>
+      <a class="topNav__link" href="./gallery.html">📸 ذكرياتنا</a>
+      <a class="topNav__link" href="./letter.html">💌 رسالتنا</a>
+      <a class="topNav__link" href="./final.html">👑 النهاية</a>
+    </nav>
+  </header>
+
+  <main class="page" role="main">
+    <section class="heroBlock">
+      <h1 class="pageTitle">عدادنا…</h1>
+      <p class="pageLead">من 27/11/2025 لحد النهارده… كل ثانية بتقربنا أكتر. 🥹♥️</p>
+    </section>
+
+    <section class="counterCard" aria-label="Relationship counter">
+      <div class="counterGrid">
+        <div class="counterItem">
+          <div class="counterValue" id="cDays">0</div>
+          <div class="counterLabel">Days</div>
+        </div>
+        <div class="counterItem">
+          <div class="counterValue" id="cHours">0</div>
+          <div class="counterLabel">Hours</div>
+        </div>
+        <div class="counterItem">
+          <div class="counterValue" id="cMinutes">0</div>
+          <div class="counterLabel">Minutes</div>
+        </div>
+        <div class="counterItem">
+          <div class="counterValue" id="cSeconds">0</div>
+          <div class="counterLabel">Seconds</div>
+        </div>
+      </div>
+      <p class="counterNote">بتتجمع… يوم ورا يوم… في حكاية بتكبر. 💞</p>
+    </section>
+  </main>
+
+  <footer class="footer">© <span id="year"></span> Mahmoud</footer>
+
+  <script type="module" src="./js/main.js"></script>
+  <script>
+    window.__PAGE__ = 'counter';
+  </script>
+</body>
+</html>
+

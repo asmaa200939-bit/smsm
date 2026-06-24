@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Surprise</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+  <div class="luxBg" aria-hidden="true"></div>
+
+  <header class="topNav" aria-label="Main navigation">
+    <a class="topNav__brand" href="./index.html" aria-label="Home">❤️</a>
+    <nav class="topNav__links" aria-label="Menu">
+      <a class="topNav__link" href="./index.html">🏠 البداية</a>
+      <a class="topNav__link" href="./counter.html">🕰️ عدادنا</a>
+      <a class="topNav__link" href="./timeline.html">📖 بداية الحكاية</a>
+      <a class="topNav__link" href="./gallery.html">📸 ذكرياتنا</a>
+      <a class="topNav__link" href="./letter.html">💌 رسالتنا</a>
+      <a class="topNav__link is-active" href="./final.html">👑 النهاية</a>
+    </nav>
+  </header>
+
+  <main class="page" role="main">
+    <section class="sceneWrap" aria-label="Fireworks surprise" style="min-height: calc(100vh - 120px); position:relative;">
+      <canvas id="fireworks" aria-hidden="true" class="fxCanvas"></canvas>
+
+      <div class="bigHeart" aria-hidden="true">
+        <div class="bigHeart__text" id="bigHeartText">I Love You I Love You I Love You I Love You I Love You</div>
+      </div>
+
+      <div class="heartCenterCard glassCard" style="margin-top:14px; text-align:center; position:relative; z-index:3;">
+        <div class="pageTitle" style="font-size: clamp(28px, 7vw, 44px);">ودي كانت أول حاجة لازم تشوفها ❤️</div>
+        <p class="pageLead" style="margin-top:10px;">خلي قلبك يفضل معايا…</p>
+        <div class="hero__actions" style="margin-top:18px;">
+          <button class="btn btn--primary" id="continueBtn" type="button">متابعة →</button>
+        </div>
+        <div class="hero__actions" style="margin-top:10px;">
+          <a class="btn btn--ghost" href="./timeline.html">تخطّي</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">© <span id="year"></span> Mahmoud</footer>
+
+  <script type="module" src="./js/main.js"></script>
+  <script>
+    window.__PAGE__ = 'heart';
+  </script>
+</body>
+</html>
+

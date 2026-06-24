@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>بداية الرحلة</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+  <div class="luxBg" aria-hidden="true"></div>
+  <div class="floatingHearts" aria-hidden="true"></div>
+  <div class="stars" aria-hidden="true"></div>
+
+  <header class="topNav" aria-label="Main navigation">
+    <a class="topNav__brand" href="./index.html" aria-label="Home">❤️</a>
+    <nav class="topNav__links" aria-label="Menu">
+      <a class="topNav__link is-active" href="./index.html">🏠 البداية</a>
+      <a class="topNav__link" href="./counter.html">🕰️ عدادنا</a>
+      <a class="topNav__link" href="./timeline.html">📖 بداية الحكاية</a>
+      <a class="topNav__link" href="./gallery.html">📸 ذكرياتنا</a>
+      <a class="topNav__link" href="./letter.html">💌 رسالتنا</a>
+      <a class="topNav__link" href="./final.html">👑 النهاية</a>
+    </nav>
+  </header>
+
+  <main class="page" role="main">
+    <section class="hero" aria-label="Welcome">
+      <div class="hero__content">
+        <h1 class="hero__title">Happy Birthday ❤️</h1>
+        <p class="hero__type" aria-label="Typewriter text">
+          <span data-typewriter>
+            في ناس بتدخل حياتنا وتغيرها...
+            وفي ناس بتبقى الحياة نفسها.
+          </span>
+        </p>
+
+        <div class="hero__actions">
+          <a class="btn btn--primary btn--glow" href="./heart.html" id="startJourney">ابدأ الرحلة</a>
+        </div>
+
+        <div class="hero__note">رحلة رومانسية بتفاصيل ناعمة…</div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">© <span id="year"></span> Mahmoud</footer>
+
+  <script type="module" src="./js/main.js"></script>
+  <script>
+    window.__PAGE__ = 'home';
+  </script>
+</body>
+</html>
+

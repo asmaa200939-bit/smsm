@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Photo Gallery - Page 2</title>
+  <link rel="stylesheet" href="./assets/css/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar__inner">
+      <a class="brand" href="./index.html" aria-label="Home">
+        <span class="brand__title">Photo Gallery</span>
+      </a>
+
+      <nav class="nav" aria-label="Gallery pages">
+        <a class="nav__link" href="./page1.html">Page 1</a>
+        <a class="nav__link is-active" href="./page2.html">Page 2</a>
+        <a class="nav__link" href="./page3.html">Page 3</a>
+        <a class="nav__link" href="./page4.html">Page 4</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <h1 class="hero__title">Gallery - Page 2</h1>
+      <p class="hero__subtitle">Showing a portion of auto-discovered images.</p>
+    </section>
+
+    <section class="gallery" data-gallery-root>
+      <!-- cards inserted by JS -->
+    </section>
+
+    <div class="pager">
+      <a class="pager__link" href="./page1.html">← Prev</a>
+      <a class="pager__link pager__link--right" href="./page3.html">Next →</a>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p class="footer__text">© <span id="year"></span> Photo Gallery</p>
+  </footer>
+
+  <script type="module" src="./assets/js/gallery.js"></script>
+  <script>
+    window.__GALLERY_PAGE__ = 2;
+  </script>
+</body>
+</html>
+
